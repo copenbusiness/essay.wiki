@@ -9,6 +9,8 @@ RISC-V有几个重要的软件生态需要做：
 
 Kubernetes生态/CNCF。
 
+OpenStack/KVM
+
 JDK 。
 
 Java 应用服务器。
